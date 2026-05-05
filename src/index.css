@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-sans bg-e-cream text-e-mid antialiased;
+}
+
+h1, h2, h3 {
+  @apply font-serif text-e-dark;
+}
