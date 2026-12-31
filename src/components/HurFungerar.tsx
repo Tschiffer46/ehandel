@@ -1,23 +1,19 @@
 const steps = [
   {
     title: 'Vi pratar',
-    description: 'Ett kostnadsfritt samtal där ni berättar om er affär och vad ni vill nå. Vi lyssnar.',
+    description: 'Ni berättar om er butik och vad ni behöver. Samtalet kostar inget.',
   },
   {
     title: 'Förslag och offert',
-    description: 'Tydligt upplägg, fast pris eller löpande, ingen bindning. Ni vet vad ni får.',
+    description: 'Ett upplägg med fast pris eller löpande, utan bindning.',
   },
   {
     title: 'Vi bygger',
-    description: 'Korta avstämningar varje vecka. Ni ser hur det växer fram, inget gissningsarbete i slutet.',
+    description: 'Korta avstämningar varje vecka. Ni ser hur butiken växer fram.',
   },
   {
     title: 'Lansering',
-    description: 'Vi går live tillsammans. Utbildning så ni kan driva butiken själva från dag ett.',
-  },
-  {
-    title: 'Vi finns kvar',
-    description: 'Som rådgivare, support eller utvecklingspartner när butiken växer. Aldrig påtvingat.',
+    description: 'Vi öppnar butiken tillsammans och går igenom hur ni sköter den.',
   },
 ]
 

@@ -2,14 +2,12 @@ export default function Hero() {
   return (
     <section className="hero">
       <div className="wrap hero-text">
-        <h1>Shopify-butiker som säljer, byggda av entreprenörer.</h1>
+        <h1>Shopify-butiker för mindre företag.</h1>
         <p className="lead">
-          Vi bygger nya e-butiker och förbättrar befintliga. Främst på Shopify, även på Shopware för
-          komplexa behov. Allt med fötterna i Skåne och förståelse för småföretagets verklighet.
+          Vi bygger nya butiker och hjälper till med befintliga. Just nu tar vi bara mindre uppdrag.
         </p>
         <div className="actions">
-          <a className="button" href="#kontakt">Boka kostnadsfritt samtal</a>
-          <a className="button button-quiet" href="#erbjudande">Se vad vi gör</a>
+          <a className="button" href="#referenser">Se ett exempel</a>
         </div>
       </div>
       <div className="horizon">

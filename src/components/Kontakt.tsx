@@ -32,8 +32,8 @@ export default function Kontakt() {
     <section className="section contact" id="kontakt">
       <div className="wrap contact-grid">
         <div className="stack">
-          <h2>Hör av er</h2>
-          <p className="lead">Berätta kort om er affär eller vad ni vill nå, så bokar vi ett samtal. Inga säljare, inga formulär-pingbacks, bara ett mejl från oss.</p>
+          <h2>Hör gärna av er</h2>
+          <p className="lead">Berätta kort vad ni behöver, så svarar vi med ett mejl.</p>
         </div>
 
         {status === 'success' ? (

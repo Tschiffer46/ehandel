@@ -20,7 +20,7 @@ export default function Referenser() {
     <section className="section" id="referenser">
       <div className="wrap">
         <div className="section-head">
-          <h2>Vi arbetar med Shopify i dag</h2>
+          <h2>Ett exempel: AZ Profil</h2>
           <p className="lead">
             AZ Profil i Lund säljer profilkläder till föreningar och företag. Vi har byggt deras
             butik i Shopify, <a href="https://butik.azprofil.se">butik.azprofil.se</a>.
@@ -34,9 +34,6 @@ export default function Referenser() {
             </div>
           ))}
         </div>
-        <p className="mt-10">
-          <a href="#kontakt">Hör av er</a> om ni vill veta mer om hur butiken är byggd.
-        </p>
       </div>
     </section>
   )
