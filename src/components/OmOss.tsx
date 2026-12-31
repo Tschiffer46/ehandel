@@ -1,5 +1,3 @@
-import { COMPANY_NAME } from '../company'
-
 export default function OmOss() {
   return (
     <section className="section" id="om-oss">
@@ -16,7 +14,7 @@ export default function OmOss() {
           varje gång.
         </p>
         <p className="lead">
-          {COMPANY_NAME} driver flera tjänster utöver e-handel. Vi bygger även hemsidor för
+          Agile Transition driver flera tjänster utöver e-handel. Vi bygger även hemsidor för
           småföretag och arbetar som rådgivare inom affärs- och produktutveckling.
         </p>
         <p className="flex flex-wrap gap-6">
