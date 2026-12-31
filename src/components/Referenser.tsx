@@ -1,30 +1,42 @@
+const parts = [
+  {
+    title: 'En egen butik per kund',
+    description:
+      'Varje förening eller företag får ett utvalt sortiment med sin egen logotyp. Medlemmar och anställda loggar in med en butikskod.',
+  },
+  {
+    title: 'Rabatten ligger i priset',
+    description: 'Kunden ser sitt eget pris direkt i butiken och behöver inte komma ihåg någon rabattkod.',
+  },
+  {
+    title: 'Beställning utan listor',
+    description:
+      'Var och en beställer själv. Föreningen eller kontoret slipper förskott, lager och listor att samla in.',
+  },
+]
+
 export default function Referenser() {
   return (
-    <section id="referenser" className="py-24 bg-e-light">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-e-dark text-center mb-4">
-          Kundcase
-        </h2>
-        <p className="text-e-mid text-center mb-14 max-w-2xl mx-auto leading-relaxed">
-          Vi arbetar just nu med våra första e-handelskunder. Konkreta case
-          publiceras här inom kort. Vill ni höra vad vi har gjort under tiden?
-          Hör av er, så berättar vi gärna.
-        </p>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-          {[0, 1, 2].map((i) => (
-            <div
-              key={i}
-              className="bg-e-cream rounded-xl border border-e-border p-5"
-              aria-hidden="true"
-            >
-              <div className="aspect-square w-full rounded-lg bg-e-border/60 mb-4" />
-              <div className="h-4 w-1/2 rounded bg-e-border/60 mb-3" />
-              <div className="h-3 w-full rounded bg-e-border/40 mb-2" />
-              <div className="h-3 w-4/5 rounded bg-e-border/40" />
+    <section className="section" id="referenser">
+      <div className="wrap">
+        <div className="section-head">
+          <h2>Vi arbetar med Shopify i dag</h2>
+          <p className="lead">
+            AZ Profil i Lund säljer profilkläder till föreningar och företag. Vi har byggt deras
+            butik i Shopify, <a href="https://butik.azprofil.se">butik.azprofil.se</a>.
+          </p>
+        </div>
+        <div className="columns">
+          {parts.map((part) => (
+            <div className="column" key={part.title}>
+              <h3>{part.title}</h3>
+              <p>{part.description}</p>
             </div>
           ))}
         </div>
+        <p className="mt-10">
+          <a href="#kontakt">Hör av er</a> om ni vill veta mer om hur butiken är byggd.
+        </p>
       </div>
     </section>
   )

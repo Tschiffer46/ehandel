@@ -23,26 +23,19 @@ const points = [
 
 export default function VarforOss() {
   return (
-    <section id="varfor-oss" className="py-24 bg-e-light">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-e-dark text-center mb-14">
-          Varför Agile Transition
-        </h2>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+    <section className="section section-sky" id="varfor-oss">
+      <div className="wrap">
+        <div className="section-head">
+          <h2>Varför Agile Transition</h2>
+        </div>
+        <dl className="terms">
           {points.map((point) => (
-            <div
-              key={point.title}
-              className="bg-e-cream rounded-2xl border border-e-border p-7 shadow-sm"
-            >
-              <div className="w-10 h-1 bg-e-clay rounded-full mb-4" />
-              <h3 className="font-serif font-semibold text-e-dark text-lg mb-2">
-                {point.title}
-              </h3>
-              <p className="text-e-mid text-sm leading-relaxed">{point.description}</p>
+            <div key={point.title}>
+              <dt>{point.title}</dt>
+              <dd>{point.description}</dd>
             </div>
           ))}
-        </div>
+        </dl>
       </div>
     </section>
   )
