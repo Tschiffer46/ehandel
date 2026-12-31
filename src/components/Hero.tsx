@@ -1,3 +1,5 @@
+import butik from '../assets/azprofil-butik.jpg'
+
 export default function Hero() {
   return (
     <section className="hero">
@@ -13,7 +15,7 @@ export default function Hero() {
       <div className="horizon">
         <div className="wrap horizon-row is-single">
           <div className="shot">
-            <img src="/azprofil-butik.jpg" width="1279" height="640" alt="AZ Profils butik för profilkläder" />
+            <img src={butik} width="1279" height="640" alt="AZ Profils butik för profilkläder" />
           </div>
         </div>
       </div>
